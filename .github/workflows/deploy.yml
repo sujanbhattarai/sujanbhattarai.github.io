@@ -15,7 +15,7 @@ jobs:
         with:
           persist-credentials: false
       - run: node --check app.js && node --check lab.js && python3 tests/check.py
-      - run: mkdir _site && cp index.html app.js lab.js style.css resume.pdf _site/
+      - run: mkdir _site && cp index.html app.js lab.js style.css portrait.webp resume.pdf _site/
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:

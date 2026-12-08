@@ -23,7 +23,7 @@ function display(){
  for(let sample of checks){let el=document.createElement('span');el.className=sample.ok?'good':'bad';el.title=new Date(sample.time).toLocaleTimeString()+' · '+sample.status+' · '+sample.ms+' ms';el.setAttribute('aria-label',el.title);el.setAttribute('role','img');historyBox.append(el)}
 }
 async function probe(){
- if(busy||document.hidden)return;check.disabled=busy=true;check.textContent='Checking…';
+ if(location.protocol==='file:'){byId('note').textContent='Homepage checks run on the hosted website. The calculator works offline.';check.disabled=true;return} if(busy||document.hidden)return;check.disabled=busy=true;check.textContent='Checking…';
  const start=performance.now(),ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),10000);let ok=false,status;
  try{const response=await fetch('/',{cache:'no-store',signal:ctrl.signal});
  const html=await response.text();ok=response.ok&&html.includes('id="projects"')&&html.includes('Sujan Bhattarai');
