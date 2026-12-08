@@ -795,3 +795,83 @@ summary {
     transition: none !important;
   }
 }
+
+html {
+  background: #0f1220;
+}
+
+body {
+  --c: #63e6d4;
+  --ink: #eef2ff;
+  --paper: #14192b;
+  --line: #39435b;
+
+  background:
+    radial-gradient(ellipse at 12% 0%, #23496c 0%, transparent 52%),
+    radial-gradient(ellipse at 90% 75%, #40305f 0%, transparent 55%),
+    #0f1220;
+  background-attachment: fixed;
+}
+
+.hero {
+  background: transparent;
+}
+
+header,
+nav.open {
+  background: #111728f5;
+}
+
+header {
+  border-bottom-color: var(--line);
+}
+
+p,
+.hero .copy p {
+  color: #c4cde0;
+}
+
+.stats {
+  background: #111728cc;
+}
+
+#projects article:not([hidden]),
+.panel {
+  background: #181f33;
+  color: var(--ink);
+}
+
+.bars {
+  background: #252e46;
+}
+
+.dark,
+.dark:hover,
+.purple,
+.purple:hover,
+.switch [aria-pressed="true"],
+.path [aria-pressed="true"] {
+  background: var(--c);
+  border-color: var(--c);
+  color: #10232a;
+}
+
+.outline:hover {
+  background: #252c42;
+  color: var(--ink);
+}
+
+.profile-photo {
+  width: clamp(100px, 14vw, 150px);
+  aspect-ratio: 1;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
