@@ -87,3 +87,35 @@ header{border-bottom:1px solid #eae7f1}.bar{height:76px}.logo{font-size:2.12rem}
 .label:before{content:'';width:26px;height:2px;background:currentColor}
 .label:before{content:'';width:26px;height:2px;background:currentColor}
 .label:before{content:'';width:26px;height:2px;background:currentColor}
+
+
+.hero {
+  background:
+    radial-gradient(ellipse at 15% 15%, #23496c 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 75%, #4b376e 0%, transparent 50%),
+    #0f1220;
+  color: #eef2ff;
+}
+
+.hero .role {
+  color: #63e6d4;
+}
+
+.hero .copy p {
+  color: #c4cde0;
+}
+
+.hero .btn.purple {
+  background: #63e6d4;
+  border-color: #63e6d4;
+  color: #10232a;
+}
+
+.hero .btn.outline {
+  color: #eef2ff;
+  border-color: #7a849e;
+}
+
+.hero .btn.outline:hover {
+  background: #252c42;
+}
