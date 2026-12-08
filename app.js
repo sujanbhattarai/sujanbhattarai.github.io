@@ -6,9 +6,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});
 const links=[...nav.querySelectorAll('a')];
 function highlight(){let here=links[0];for(let link of links)if(document.querySelector(link.hash).getBoundingClientRect().top<=innerHeight*.36)here=link;links.forEach(link=>link.classList.toggle('active',link===here))}
 addEventListener('scroll',highlight,{passive:true});highlight();
-const tabs=[...document.querySelectorAll('.switch button')],projects=[...document.querySelectorAll('article')];
-function selectProject(i){tabs.forEach((tab,j)=>{tab.setAttribute('aria-pressed',j===i);projects[j].hidden=i!==j})}
-tabs.forEach((tab,i)=>tab.onclick=()=>selectProject(i));selectProject(0);
 addEventListener('load',()=>setTimeout(()=>{const timing=performance.getEntriesByType('navigation')[0];for(const [id,value] of [['first',timing?.responseStart],['total',timing?.loadEventEnd]])document.getElementById(id).textContent=value?Math.round(value)+' ms':'Unavailable'},15));
 
 const waveLayer=document.querySelector('.waves');

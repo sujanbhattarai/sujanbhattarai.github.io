@@ -7,3 +7,41 @@ header{border-bottom:1px solid #eae7f1}.bar{height:76px}.logo{font-size:2.12rem}
 @media(max-width:790px){#menu{display:block;margin-left:12px;border:0;font-size:1.4rem;padding:6px}.dark{margin-left:auto;font-size:.9rem;padding:8px 19px}.bar{height:66px}nav{display:none}nav.open{display:flex;flex-direction:column;position:absolute;top:66px;left:0;width:100%;background:var(--paper);padding:24px 0 32px;box-shadow:0 15px 15px #2221}.bio,.row,article:not([hidden]){grid-template-columns:1fr;gap:0}.copy{padding-top:40px}.copy p{font-size:1rem;max-width:485px;margin-top:14px}.copy .actions{gap:10px;margin:22px 0 0}.copy .btn{padding:11px 15px;font-size:.875rem}.copy h1{font-size:clamp(1.9rem,9vw,3rem)}.stage{height:clamp(195px,53vw,258px);margin-top:26px}.waves{width:160%;left:-30%}.numbers{grid-template-columns:1fr 1fr;gap:22px 0;padding:24px 0}.numbers div:nth-child(3){border:0;padding:0}.numbers div{font-size:.835rem}.block{padding:48px 0}.block h2{margin-bottom:24px}.block .actions{gap:18px}.bio p{font-size:1.05rem}.row{gap:14px}.switch button{font-size:.89rem;padding:9px 13px}.card{padding-top:25px}.controls label,.controls input,.controls select{width:100%}.panel small{font-size:.75rem}.readings strong{font-size:1.2rem}}
 @media(max-width:365px){.copy .btn{padding:10px;font-size:.82rem}.numbers div{font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+.copy {
+  padding-top: clamp(32px, 3vw, 48px);
+}
+.stage {
+  height: clamp(245px, 20vw, 305px);
+  margin-top: 20px;
+}
+#projects .grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+}
+#projects article {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  animation: none;
+}
+#projects .viz {
+  border-radius: 0;
+  padding: 7% 8%;
+}
+#projects .card {
+  padding: clamp(19px, 3vw, 32px);
+}
+.project-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-weight: 600;
+}
+@media (max-width: 700px) {
+  #projects .grid { grid-template-columns: 1fr; }
+  .stage { height: clamp(185px, 50vw, 245px); }
+}
