@@ -52,6 +52,38 @@ header{border-bottom:1px solid #eae7f1}.bar{height:76px}.logo{font-size:2.12rem}
 #contact .label::before {
   content: none;
 }
+.profile-photo {
+  width: clamp(100px, 14vw, 150px);
+  aspect-ratio: 1;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero {
+  padding-bottom: 36px;
+}
+
+.profile-photo {
+  width: clamp(100px, 14vw, 150px);
+  aspect-ratio: 1;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 .label:before{content:'';width:26px;height:2px;background:currentColor}
 .label:before{content:'';width:26px;height:2px;background:currentColor}
 .label:before{content:'';width:26px;height:2px;background:currentColor}
